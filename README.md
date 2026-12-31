@@ -9,7 +9,7 @@ Internal preview: drafts for review.
 
 ## Mobile ads
 
-`ads/` holds fifty-five films: five ads in each of the eleven identities. `<identity>-<ad>.mp4` is 1080 x 1920 at 60 frames, `-s.mp4` is the small copy the site plays. Made by `colour/src/film.mjs` in the thrill-city repository.
+`ads/` holds sixty-six films: six ads in each of the eleven identities. `<identity>-<ad>.mp4` is 1080 x 1920 at 60 frames, `-s.mp4` is the small copy the site plays. Made by `colour/src/film.mjs` in the thrill-city repository.
 
 ## Shirts and caps
 
